@@ -1,6 +1,6 @@
 ## Choose the file for your game
 
-Download **Field Emitters 1.4.0** for the Minecraft version and loader your instance already uses. In multiplayer, put the matching mod on the server and on every player's client. [CurseForge files](https://www.curseforge.com/minecraft/mc-mods/field-emitters/files) · [Modrinth versions](https://modrinth.com/mod/field-emitters/versions)
+Download **Field Emitters 1.6.11** for the Minecraft version and loader your instance already uses. In multiplayer, put the matching mod on the server and on every player's client. [CurseForge files](https://www.curseforge.com/minecraft/mc-mods/field-emitters/files) · [Modrinth versions](https://modrinth.com/mod/field-emitters/versions)
 
 | Minecraft | Available loaders | Java |
 | --- | --- | --- |
@@ -12,6 +12,12 @@ Download **Field Emitters 1.4.0** for the Minecraft version and loader your inst
 3. Add a mod that can supply energy, unless your server has set the field cost to zero. You need a generator or charged cell with a compatible output. Connect it to an emitter base or rail.
 4. Start the game. Look for **Field Emitter** in the creative inventory, or use the [crafting recipes](https://github.com/shikyo13/Field-Emitters/wiki/Crafting-recipes) in survival.
 
+## Upgrade an existing world
+
+1. Stop the game and server. Back up the world and configuration together.
+2. Replace the old Field Emitters JAR on the server and all clients. Keep only one copy, even if the older file has a shorter name.
+3. Start the world. Your networks and settings convert automatically. Check an existing field with the tuner before reopening the server. To roll back, restore the backup and the old mod files.
+
 ## Read the energy display
 
 Open **Overview**. **Stored** is the energy available to the network. **Needs** is how much it uses each game tick while running. Compatible power cables can feed any connected member. A lever or redstone block only switches the field.
@@ -21,8 +27,8 @@ At the default cost, each projected block uses **2 FE per tick**. A five-block-h
 ## Change energy settings for a world
 
 1. Start the game or server once to generate the config, then close the world or stop the server before editing.
-2. Open `<world>/serverconfig/fieldemitters-server.toml`. On **Fabric 1.20.1**, use the instance's `config/fieldemitters-server.toml`.
-3. Edit the setting in the **balance** section and reopen the world. In multiplayer, the server's settings apply to everyone.
+2. On Forge, open `<world>/serverconfig/fieldemitters-server.toml`. On Fabric and NeoForge, open `config/fieldemitters-server.toml` in the instance or server folder.
+3. Edit the setting in the relevant section and reopen the world. In multiplayer, the server's settings apply to everyone.
 
 | Setting | Default | What it changes |
 | --- | --- | --- |
@@ -30,4 +36,4 @@ At the default cost, each projected block uses **2 FE per tick**. A five-block-h
 | `emitterCapacity` | 100000 | Energy each emitter or rail can store. |
 | `emitterTransferRate` | 10000 | Maximum energy one emitter or rail accepts per tick. |
 
-In 1.4.0, posts and opposing rails connect up to **20 blocks** apart. For a longer wall, add another post along the line. For a dome, the **Radius** control is under **Connections** on the Projection Tower. [Domes and spheres](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres)
+By default, posts and opposing rails connect up to **20 blocks** apart, measured between the blocks. Change `fields.maxConnectionDistance` in the server file to allow 2–128 blocks. Longer fields use more power. The separate client setting `fieldRenderDistance` in `config/fieldemitters-client.toml` controls how far away you can see fields. The default is 128 blocks. Both ends of a link still need loaded chunks.

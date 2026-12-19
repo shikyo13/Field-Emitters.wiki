@@ -24,6 +24,10 @@ Makes **four** rails, enough for two facing pairs. [Rails and bridges](https://g
 | Amethyst shard | Redstone dust | Amethyst shard |
 | Iron ingot | Copper ingot | Iron ingot |
 
+## Corner Field Rail
+
+Place three Field Rails in an L on the crafting grid to make two Corner Field Rails. Craft twice to get the four corners for a hatch. [Mount the corners](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges#cover-a-rectangular-opening)
+
 ## Field Tuner
 
 Makes one tuner. Use it to open a field remotely or sample a mob for a filter. [Using the Field Tuner](https://github.com/shikyo13/Field-Emitters/wiki/Using-the-Field-Tuner)
@@ -34,7 +38,7 @@ Makes one tuner. Use it to open a field remotely or sample a mob for a filter. [
 | Copper ingot | Glass pane | Copper ingot |
 | Iron ingot | Redstone dust | Iron ingot |
 
-## Projection Tower
+## Dome Emitter
 
 Makes one tower for a dome or a full sphere. The three Field Emitters are ingredients in this recipe. [Domes and spheres](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres)
 

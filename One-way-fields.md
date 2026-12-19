@@ -1,9 +1,13 @@
 Travel directions let you make a gate that works differently from each side. First choose **who** the field should stop on **Blocking**. Then choose **which crossings** it should stop under **Travel directions**.
 
+For a quick demonstration, choose **Presets → One-way guard**, then change **Test from**. Use **Guarded direction** to reverse the rule. Choose **Apply to network** to save your changes.
+
+![Two villagers approach the same gate from opposite directions](https://raw.githubusercontent.com/shikyo13/Field-Emitters/main/docs/gallery/one-way-gate.gif)
+
 ## Keep mobs out of a perimeter and let them leave
 
 1. Close a rectangle with four Field Emitters and power it. Walk around the perimeter and check that all four walls have formed.
-2. Open a post and select **Connections → Editing: Network defaults** to change the whole perimeter.
+2. Open a post and select **Connections → Network defaults** to change the whole perimeter.
 3. Under **Blocking**, check **Hostile**. Open **Travel directions** and set **Directions** to **Relative (inside/outside)**.
 4. Check **Outside → Inside** and uncheck **Inside → Outside**. A hostile mob approaching from outside is stopped. One already inside can walk out through any side.
 5. If you want to test on yourself, also check **Players** and set **Skip owner** to **No**. Cross the same stretch of wall in both directions, then restore your usual player settings.

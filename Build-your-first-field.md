@@ -29,3 +29,7 @@ The bottom of the wall follows the ground between posts. It can step up or down 
 ![The bottom of a wall follows the steps in a grassy hillside as the field forms](https://raw.githubusercontent.com/wiki/shikyo13/Field-Emitters/images/terrain-link.gif)
 
 To give the enclosure an entrance that works in only one direction, see [One-way fields](https://github.com/shikyo13/Field-Emitters/wiki/One-way-fields). If the posts stay dark, see [Troubleshooting](https://github.com/shikyo13/Field-Emitters/wiki/Troubleshooting#my-posts-are-standing-but-the-gap-is-empty).
+
+## Put a field on an airship
+
+On Minecraft 1.21.1 with NeoForge or Fabric, install Sable and put both posts on the same deck. Connect onboard power and check the field before assembly. If you're using Create: Aeronautics on NeoForge, assemble the ship with the Physics Assembler. The field moves and tilts with the deck. Test both travel directions while standing on the ship.

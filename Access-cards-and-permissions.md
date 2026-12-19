@@ -26,4 +26,4 @@ Open **Access → Field management**, enter the player's Minecraft account name 
 
 ## Move a build to another world
 
-Save the field and its cards with the structure in 1.4.0. The field carries the issue records for its configured groups. Player-bound cards remain tied to the same Minecraft player. If the structure was saved before 1.4.0, export it again from the original world or issue new cards at the destination. Pasting an older copy cannot undo a revocation in the destination world.
+Save the field and its cards with the structure in Field Emitters 1.4.0 or later. The field carries the issue records for its configured groups. Player-bound cards remain tied to the same Minecraft player. If the structure was saved before 1.4.0, export it again from the original world or issue new cards at the destination. Pasting an older copy cannot undo a revocation in the destination world.

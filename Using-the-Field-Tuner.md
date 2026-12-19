@@ -6,9 +6,17 @@ Right-click a post, rail or tower to open its controls. An empty hand works at t
 2. Choose the network by name or coordinates. You can give it a name here, such as `North gate`.
 3. Select one of its emitters to open the controls. Fields that are off still appear. To appear in the list, a network must be loaded in your current dimension and you must have permission to manage it.
 
-![The Field Manager showing the editable network name and both connected emitters](https://raw.githubusercontent.com/wiki/shikyo13/Field-Emitters/images/field-manager.png)
-
 You can also assign **Open Field Tuner** under Minecraft's **Options → Controls → Key Binds**. With the tuner in your inventory, the key opens the emitter you are looking at or the Field Manager when you look away.
+
+## Test a crossing before applying a change
+
+Open **Presets → One-way guard**. Let the hostile mob reach the field, then change **Test from** and watch the same mob approach from the other side. **Guarded direction** reverses the rule. **Test from** only changes the example.
+
+![Testing a gate in the Field Tuner](https://raw.githubusercontent.com/shikyo13/Field-Emitters/main/docs/gallery/field-tuner-preview.jpg)
+
+The draft follows you between pages. Choose **Apply to network** to update the whole network or **Apply to link** for the selected connection. **Discard** keeps the original settings. **Undo** reverses one change, including an entire preset.
+
+Use **My presets** for up to eight saved setups on this computer. Select which sections to save. **Looks** stores six appearance presets. **Reset section** affects the open section. **Reset all** asks first and leaves access, checkpoints, energy, size, counters and individual connection overrides alone.
 
 ## Find the setting you need
 
@@ -20,7 +28,8 @@ You can also assign **Open Field Tuner** under Minecraft's **Options → Control
 | Damage | Choose what gets hurt on contact and how often. [Contact damage](https://github.com/shikyo13/Field-Emitters/wiki/Contact-damage) |
 | Appearance | Change field colors, pattern, formation, light or visibility. [Appearance](https://github.com/shikyo13/Field-Emitters/wiki/Appearance-and-sounds) |
 | Sounds | Choose a sound set or switch off one kind of sound. [Sounds](https://github.com/shikyo13/Field-Emitters/wiki/Appearance-and-sounds#change-what-you-hear) |
-| Connections | Select one link, turn a rail into a bridge, or change a tower's shape and radius. [Bridges](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges) · [Towers](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres) |
+| Connections | Choose the network defaults or one link on the map. |
+| Field | Change the rail orientation, dome shape, radius or rain protection. Use **Presets → Bridge** for a walkable floor. [Bridges](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges) · [Towers](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres) |
 | Access | Give out cards, invite managers or inspect inventories. [Cards](https://github.com/shikyo13/Field-Emitters/wiki/Access-cards-and-permissions) · [Checkpoints](https://github.com/shikyo13/Field-Emitters/wiki/Inventory-checkpoints) |
 
 ## Use the tuner in your hand

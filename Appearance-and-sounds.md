@@ -1,26 +1,29 @@
-**Pattern** is what the powered field looks like. **Formation** is how a wall or bridge appears when it starts. On a Projection Tower the animation control is called **Projection**.
+Open **Appearance → Patterns** to choose among 17 field patterns. Drag the preview to turn it, click the field to test an impact or use **Replay** to watch the formation. **Day** and **Night** only change the preview.
 
-## Set a field color and a different impact color
+![Circuits lighting up around an impact](https://raw.githubusercontent.com/shikyo13/Field-Emitters/main/docs/gallery/circuitry.gif)
 
-1. Right-click an emitter and open **Appearance**. Pick a **Field color** preset. To enter your own color, open **Custom colors** and use six hexadecimal digits, for example `52E5FF` for cyan.
-2. Use **Pattern** to cycle through **Hex lattice**, **Smooth glow**, **Drifting pixels** and **Plasma**. The plasma pattern in the picture below makes the difference between the field and the bright veins easy to see.
-3. In **Custom colors**, change **Effect color** from **Matches field** to **Separate color**. Pick the second color. It affects details such as plasma veins, impacts and fizzle particles.
-4. Switch the field on and try throwing a projectile against it with **Projectiles** enabled under **Blocking**.
+## Set the field and impact colors
 
-![The Appearance controls for field color, pattern, formation and display options](https://raw.githubusercontent.com/wiki/shikyo13/Field-Emitters/images/appearance-controls.png)
-
-![A purple wall with the Plasma pattern stretched between two posts](https://raw.githubusercontent.com/wiki/shikyo13/Field-Emitters/images/wall-plasma-purple.jpg)
+Choose the main color in **Patterns**. In **Advanced**, select a separate effect color to change details such as plasma veins and impacts. Enter a six-digit hex color such as `52E5FF` for cyan. Choose **Apply to network** to update the field.
 
 ## Change how the field starts
 
-Choose **Formation** for a wall or rail, or **Projection** for a tower. To see it again, switch the field off and back on under **Overview**. On a raised bridge, step onto solid ground first.
+Under **Patterns**, choose a **Formation**. When you change a bridge, stand on solid ground while it reforms. A dome or sphere takes four seconds to form. Its surface starts blocking once the shell is complete.
 
-A tower takes four seconds to form. Walls and rails also have six four-second projection effects. Those become active at the end of the animation. **Sweep**, **Dissolve / reform** and **Fade** on walls and rails become active as the field builds.
+## Choose a hardware finish
+
+Open **Hardware** to compare the seven finishes with the posts folded or deployed. **My default** changes how items and hardware with **Default finish** look on your computer. Save combinations under **Looks** to reuse them without changing the field's rules.
+
+![Seven hardware finishes on the same emitter](https://raw.githubusercontent.com/shikyo13/Field-Emitters/main/docs/gallery/hardware-finishes.gif)
 
 ## Hide the wall or turn off its light
 
-Open **Appearance → Display options**. **Show forcefield** controls the visible surface. **Light nearby blocks** controls block light. A hidden field can still stop entities and run its sensor. Use **Overview → Enabled** to switch the field off entirely.
+**Advanced** controls visibility and lighting. A hidden field can still block movement and send a redstone signal. Use **Overview → Enabled** to turn the field off entirely.
+
+**Response** controls effects for weather, biomes and crossings. **Graphics** changes rendering quality on your computer. Choose **Custom** to adjust rendering detail, refraction, weather effects per frame and moving hardware.
 
 ## Change what you hear
 
-Open **Sounds** to cycle **Sound set**. Switch **Power on / off sounds**, **Impact sounds** or **Damage sounds** individually. Use **All field sounds** to silence the network.
+Open **Sounds** to audition the sound sets. Enable or mute individual events. For passage sounds, also enable the passage effect under **Appearance → Response**.
+
+[Watch the pattern and finish comparison](https://youtu.be/ZnPET-oE82E)

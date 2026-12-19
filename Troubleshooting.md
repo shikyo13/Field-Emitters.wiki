@@ -13,7 +13,7 @@ Check for a sudden rise or drop of more than four blocks between neighboring col
 
 ## I fall through my bridge
 
-Mount the rails on opposite **vertical** faces at the same height. Click **Connections → Bridge mode** and let it finish forming before stepping on. Choosing **Horizontal floor / ceiling** sets only the shape. If you edited the blocking filter afterward, check **Players**, downward movement and **Skip owner: No**. Also check that the power supply can sustain the bridge. [Bridge layout](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges#build-a-walkable-bridge)
+Mount the rails on opposite **vertical** faces at the same height. Select **Presets → Bridge**, choose **Apply to network** and let it finish forming before stepping on. Choosing **Horizontal floor / ceiling** sets only the shape. If you edited the blocking filter afterward, check **Players**, downward movement and **Skip owner: No**. Also check that the power supply can sustain the bridge. [Bridge layout](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges#build-a-walkable-bridge)
 
 ## My lamp stays dark or misses a crossing
 
@@ -36,3 +36,7 @@ Check **Overview** again. A large shell costs more energy, needs more loaded chu
 Check that you are in the same dimension and the field is loaded. The owner can invite managers under **Access → Field management**. Having a passage card alone won't let you edit the field. If the controls show a locked preset, ask a server operator about that preset. [Field Tuner](https://github.com/shikyo13/Field-Emitters/wiki/Using-the-Field-Tuner)
 
 If the problem persists, include your **Minecraft version, loader, Field Emitters version, the smallest build that shows it, and what happened**. For a rail or wiring problem, include a picture showing both ends and where the energy or redstone connects. [Report an issue](https://github.com/shikyo13/Field-Emitters/issues/new/choose)
+
+## Rain or snow gets through
+
+Check the power supply and **Field → Keep rain out**. Wait for a dome, full sphere or horizontal rail field to finish forming. Vertical walls leave the roof open. Snow that was already there stays on the ground. If you use Immersive Vehicles or G3Project Doors Reborn, update to 1.6.11 for the renderer compatibility fixes.

@@ -1,8 +1,10 @@
-A **Field Emitter** makes a wall between two posts. A **Field Rail** mounts on a block face and can make a doorway or a walkable bridge. A **Projection Tower** makes a dome or a sphere by itself. These are the item names in **Field Emitters 1.4.0**.
+Two powered **Field Emitters** make a wall. **Field Rails** cover doorways or form a bridge, and four **Corner Field Rails** fill a rectangular opening. One **Dome Emitter** makes a dome or sphere.
 
 **[Build your first field](https://github.com/shikyo13/Field-Emitters/wiki/Build-your-first-field)** shows where to put two posts, how to power them and how to tell when the wall is working.
 
 ![Four posts enclosing a stepped hillside, with the field following the changes in ground level](https://raw.githubusercontent.com/wiki/shikyo13/Field-Emitters/images/perimeter-day.jpg)
+
+For the stable 1.6.11 release, see [installation and upgrades](https://github.com/shikyo13/Field-Emitters/wiki/Installation-and-power). The [showcase](https://youtu.be/rJPRQZLvgbA) demonstrates each build in game.
 
 ## What do you want to do?
 
@@ -12,6 +14,9 @@ A **Field Emitter** makes a wall between two posts. A **Field Rail** mounts on a
 | Protect a base on uneven ground | [Build a perimeter](https://github.com/shikyo13/Field-Emitters/wiki/Build-your-first-field#enclose-a-base) |
 | Walk across a gap or close a doorway | [Rails and bridges](https://github.com/shikyo13/Field-Emitters/wiki/Rails-and-bridges) |
 | Put a dome around a building | [Domes and spheres](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres) |
+| Keep rain and snow off my base | [Weather cover](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres#keep-rain-and-snow-out) |
+| Walk into a pressurized room without venting it | [Northstar Redux](https://github.com/shikyo13/Field-Emitters/wiki/Domes-and-spheres#seal-a-room-in-northstar-redux) |
+| Mount a field on an airship | [Sable and Create: Aeronautics](https://github.com/shikyo13/Field-Emitters/wiki/Build-your-first-field#put-a-field-on-an-airship) |
 | Stop hostile mobs but let one kind through | [Blocking filters](https://github.com/shikyo13/Field-Emitters/wiki/Blocking-filters) |
 | Let mobs out of a pen and keep them from walking back in | [One-way fields](https://github.com/shikyo13/Field-Emitters/wiki/One-way-fields) |
 | Light a lamp when someone crosses | [Sensors and redstone](https://github.com/shikyo13/Field-Emitters/wiki/Sensors-and-redstone) |

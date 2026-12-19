@@ -1,4 +1,4 @@
-Field Emitters includes two presets you can apply to an existing field. They work on all five 1.4.0 builds. You need operator permission level 2 to run the commands.
+Field Emitters includes two presets you can apply to an existing field. Both presets work on all five builds. You need operator permission level 2 to run the commands.
 
 ## Try the built-in tripwire
 
