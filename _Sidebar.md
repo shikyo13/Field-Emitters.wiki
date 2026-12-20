@@ -26,3 +26,4 @@
 
 - [Datapacks and commands](https://github.com/shikyo13/Field-Emitters/wiki/Datapacks-and-commands)
 - [Troubleshooting](https://github.com/shikyo13/Field-Emitters/wiki/Troubleshooting)
+- [Discord support](https://discord.gg/WtDxupYsdZ)

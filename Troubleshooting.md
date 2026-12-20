@@ -40,3 +40,7 @@ If the problem persists, include your **Minecraft version, loader, Field Emitter
 ## Rain or snow gets through
 
 Check the power supply and **Field → Keep rain out**. Wait for a dome, full sphere or horizontal rail field to finish forming. Vertical walls leave the roof open. Snow that was already there stays on the ground. If you use Immersive Vehicles or G3Project Doors Reborn, update to 1.6.11 for the renderer compatibility fixes.
+
+## Getting help
+
+For help with a build, ask in [ZeroNexus Discord](https://discord.gg/WtDxupYsdZ). A screenshot showing both ends of the field and the Field Tuner settings helps identify the problem.

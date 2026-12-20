@@ -28,4 +28,4 @@ For the stable 1.6.11 release, see [installation and upgrades](https://github.co
 
 For ingredients, see [Crafting recipes](https://github.com/shikyo13/Field-Emitters/wiki/Crafting-recipes). For mod dependencies and energy settings, see [Installation and power](https://github.com/shikyo13/Field-Emitters/wiki/Installation-and-power). If a build behaves differently than you expect, start with [Troubleshooting](https://github.com/shikyo13/Field-Emitters/wiki/Troubleshooting).
 
-[CurseForge downloads](https://www.curseforge.com/minecraft/mc-mods/field-emitters/files) · [Modrinth downloads](https://modrinth.com/mod/field-emitters/versions)
+[CurseForge downloads](https://www.curseforge.com/minecraft/mc-mods/field-emitters/files) · [Modrinth downloads](https://modrinth.com/mod/field-emitters/versions) · [Ask a question on Discord](https://discord.gg/WtDxupYsdZ)
